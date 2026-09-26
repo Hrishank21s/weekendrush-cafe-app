@@ -9,8 +9,8 @@ The staff app for the Weekend Rush Snooker Zone & Café. It is used by the **che
 
 **[⬇ Download the Android app (WeekendRush-Cafe.apk)](https://github.com/Hrishank21s/weekendrush-cafe-app/releases/latest/download/WeekendRush-Cafe.apk)**
 
-- Version **1.3.0**, Android 8.0 or newer
-- Checksum (SHA-256): `da12f1765f094d7dbd2acd7227828fec5ecd215e393e66c4b7c133af314fb453`
+- Version **1.4.0**, Android 8.0 or newer
+- Checksum (SHA-256): `17575edb12a45d7c0c204eb64361dc6b5197c13ec5d1fbb4736e8f3bd6232be2`
 
 ## Install (Chef)
 
